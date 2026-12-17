@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["LN732RLYQY.com.luigihayek.justpose", "LN732RLYQY.com.luigihayek.justpose.beta"],
+        "components": [{ "/": "/justpose/tiktok/*", "comment": "Retour de TikTok vers just pose" }]
+      }
+    ]
+  }
+}
